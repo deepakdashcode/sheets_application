@@ -1,0 +1,36 @@
+I want to make an application for developers
+Developers will be able to upload sheets in the form of csv
+These sheets will contain links of questions.
+The user can mark them as completed, later, or mark for review, also in each question the user can write small notes which will be displayed near the question and previewed when the user clicks it, he can also edit it.
+The user can set difficulty of each as easy, medium, hard and unique.
+The user can assign tags to these questions they can be custom tags or tags that the users have created before.
+Then there should be an option to practice questions in which the user will be given a new sheet like quiz1 or anything that user names.
+
+Then questions from each difficulty and tags that user has assigned should be selected.
+
+
+A sample workflow goes something like this.
+
+Flow 1
+
+1. Open site.
+2. Login with Google or github (or other oauth providers)
+3. Click on Add sheet.
+4. Upload the csv and name the sheet
+(The csv contains question name and link in two cols)
+The sheet appears in my sheets section
+5. The user then clicks on the sheet and then continues to solve the problems and all.
+6. The user solves question 1 and sets difficulty to medium and adds a note where he states the summary of the algorithm, the notes should be in md not plain text.
+7. Then the user assigns tag called two-pointer and sliding-window to the problem.
+
+Flow 1 ends
+
+Flow 2
+1. Open site.
+2. Login with Google or github (or other oauth providers)
+3. The user clicks on create a test section.Then he has the option to include and exclude tags for the test.
+4. A custom test is created with questions form all the sheets uploaded by user.
+5. The test contains the questions and links in platform with same interface as the sheets.
+6. The user marks answer done or failed or partially done.
+7. Then the user shall should be able to view results of the test.
+
