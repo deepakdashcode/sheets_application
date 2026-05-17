@@ -3,7 +3,8 @@
 import * as React from "react"
 import { X, Plus } from "lucide-react"
 import { Badge } from "@/components/ui/badge"
-import { Button } from "@/components/ui/button"
+import { Button, buttonVariants } from "@/components/ui/button"
+import { cn } from "@/lib/utils"
 import {
   Command,
   CommandEmpty,
@@ -65,10 +66,8 @@ export function TagInput({ selectedTags, onChange, availableTags, placeholder = 
       ))}
 
       <Popover open={open} onOpenChange={setOpen}>
-        <PopoverTrigger asChild>
-          <Button variant="outline" size="sm" className="h-6 text-[10px] px-2 rounded-full">
-            <Plus className="h-3 w-3 mr-1" /> Add
-          </Button>
+        <PopoverTrigger className={cn(buttonVariants({ variant: "ghost", size: "sm" }), "h-6 gap-1 px-2 text-xs hover:bg-transparent")}>
+          <Plus className="h-3 w-3" /> Add
         </PopoverTrigger>
         <PopoverContent className="w-[200px] p-0" align="start">
           <Command>

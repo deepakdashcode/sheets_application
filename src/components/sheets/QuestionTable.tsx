@@ -20,7 +20,7 @@ import {
   SelectValue,
 } from "@/components/ui/select"
 import { Badge } from "@/components/ui/badge"
-import { Button } from "@/components/ui/button"
+import { Button, buttonVariants } from "@/components/ui/button"
 import {
   Dialog,
   DialogContent,
@@ -177,14 +177,10 @@ function NoteDialog({ question, metadata, hasNotes, onSave }: { question: any, m
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>
-      <DialogTrigger asChild>
-        <Button 
-          variant="ghost" 
-          size="icon" 
-          className={cn("h-8 w-8", hasNotes ? "text-primary opacity-100" : "text-muted-foreground opacity-40 hover:opacity-100")}
-        >
-          <FileText className="h-4 w-4" />
-        </Button>
+      <DialogTrigger
+        className={cn(buttonVariants({ variant: "ghost", size: "icon" }), "h-8 w-8 flex items-center justify-center", hasNotes ? "text-primary opacity-100" : "text-muted-foreground opacity-40 hover:opacity-100")}
+      >
+        <FileText className="h-4 w-4" />
       </DialogTrigger>
       <DialogContent className="sm:max-w-[600px] max-h-[80vh] overflow-y-auto">
         <DialogHeader>

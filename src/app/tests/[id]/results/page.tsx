@@ -6,7 +6,7 @@ import { ArrowLeft, CheckCircle2, XCircle, HelpCircle } from "lucide-react"
 
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Button } from "@/components/ui/button"
+import { Button, buttonVariants } from "@/components/ui/button"
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table"
 
 export default async function TestResultsPage({ params }: { params: Promise<{ id: string }> }) {
@@ -48,9 +48,9 @@ export default async function TestResultsPage({ params }: { params: Promise<{ id
   return (
     <div className="space-y-6 max-w-5xl mx-auto">
       <div className="flex items-center gap-4">
-        <Button asChild variant="ghost" size="icon">
-          <Link href="/analytics"><ArrowLeft className="h-5 w-5" /></Link>
-        </Button>
+        <Link href="/analytics" className={buttonVariants({ variant: "ghost", size: "icon" })}>
+          <ArrowLeft className="h-5 w-5" />
+        </Link>
         <div>
           <h1 className="text-3xl font-bold tracking-tight">{test.name} Results</h1>
           <p className="text-muted-foreground">Completed on {new Date(test.createdAt).toLocaleDateString()}</p>
